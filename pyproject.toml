@@ -1,7 +1,7 @@
 [project]
-name = "pythonproject9"
+name = "pong"
 version = "0.1.0"
-description = "Add your description here"
+description = "This is a two-player pong game, where the player on the left uses the \"W\" and \"S\" keys, and the player on the right uses the up- and down-arrow keys."
 readme = "README.md"
 authors = [
     { name = "Asha-Venkat", email = "nasaracer2906@gmail.com" }
@@ -16,4 +16,4 @@ pythonproject9 = "pythonproject9:main"
 
 [build-system]
 requires = ["uv_build>=0.12.0,<0.13.0"]
-build-backend = "uv_build"
+build-backend = "uv_build
