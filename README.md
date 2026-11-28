@@ -8,4 +8,4 @@ Rectangles in Pygame can only move in increments of integers, and I wanted to co
 
 The code isn't great, as I just decided to fix it today.
 
-You may edit the ball speeds. Also, balldx and balldy are there, and I don't know why. My teacher set this up for me, and I think he had a different plan and used the balldx and balldy.
+You may edit the ball speeds. Also, ball_dx and ball_dy are there, and I don't know why. My teacher set this up for me, and I think he had a different plan and used the ball_dx and ball_dy.
